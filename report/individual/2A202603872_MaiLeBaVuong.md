@@ -6,7 +6,7 @@
 - **MSSV:** 2A202603872
 - **Lớp:** L3L4-Track2
 - **Repo bài nộp:** https://github.com/bavuong2005/K5-L3L4-Track2-DAY19-MaiLeBaVuong-2A202603872-Lakehouse-AI-Data
-- **Commit code & log được nộp:** `38cb00d` (kèm commit báo cáo kế tiếp trên nhánh `main`)
+- **Commit code & log được nộp:** `99e1237` (kèm commit báo cáo kế tiếp trên nhánh `main`)
 - **Python, hệ điều hành và phiên bản dependency thực tế:**
   - Hệ điều hành: Windows (win32)
   - Python: `3.11.9` (trong `.venv`)
@@ -14,7 +14,7 @@
 
 ## 2. Tóm tắt cách làm
 
-Trong Lab 19, tôi hoàn thiện toàn bộ 5 milestone core (**M1–M5**) và phần nâng cao tùy chọn (**Stretch S1**) trong [lab/src/template.py](../../lab/src/template.py), giữ nguyên hoàn toàn 17 file khóa trong `lab/config/FROZEN.sha256` (`python lab/tools/check_frozen.py` báo `FROZEN OK: 17/17 protected files match.`).
+Trong Lab 19, hoàn thiện toàn bộ 5 milestone core (**M1–M5**) và phần nâng cao tùy chọn (**Stretch S1**) trong [lab/src/template.py](../../lab/src/template.py), giữ nguyên hoàn toàn 17 file khóa trong `lab/config/FROZEN.sha256` (`python lab/tools/check_frozen.py` báo `FROZEN OK: 17/17 protected files match.`).
 
 - **Ghim Run Manifest & Time Travel (M1):** Tạo hợp đồng tái lập (`run_manifest.json`) ghim cố định `run_id`, `table`, `snapshot_id`, `model_id`, `dimension`, `prompt_version`, `index_version`. Sau khi cập nhật bảng từ corpus v1 (`1.5%`) sang v2 (`2.0%`), đọc lại `run_manifest.json` từ đĩa và truy vấn `table.read_rows(snapshot_id=...)` để dựng lại chính xác dữ liệu cũ mà không làm rollback `current_snapshot_id`.
 - **Direct Path vs. Catalog (M2):** Đối chiếu `DirectPathTableReader` (chỉ đọc trực tiếp từ `metadata.json` và chặn ghi bằng `PermissionError`) với `LocalIcebergCatalog` (quản lý con trỏ metadata và commit atomic tạo snapshot mới).
@@ -30,7 +30,7 @@ Trong Lab 19, tôi hoàn thiện toàn bộ 5 milestone core (**M1–M5**) và p
 
 ## 3. Kết quả và bằng chứng
 
-- **Code bài làm:** [lab/src/template.py](../../lab/src/template.py) (commit `38cb00d`)
+- **Code bài làm:** [lab/src/template.py](../../lab/src/template.py)
 - **Log tự kiểm Core (M1–M5):** [lab/results/pytest-core.txt](../../lab/results/pytest-core.txt) (`8 passed, 2 deselected in 0.64s`)
 - **Log Edge Cases & FROZEN:** [lab/results/pytest-edge.txt](../../lab/results/pytest-edge.txt) (`20 passed in 3.10s`)
 - **Log Stretch S1:** [lab/results/pytest-stretch.txt](../../lab/results/pytest-stretch.txt) (`2 passed, 8 deselected in 0.30s`)
