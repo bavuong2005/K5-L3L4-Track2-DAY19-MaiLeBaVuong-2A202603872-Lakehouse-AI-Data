@@ -6,7 +6,7 @@
 - **MSSV:** 2A202603872
 - **Lớp:** L3L4-Track2
 - **Repo bài nộp:** https://github.com/bavuong2005/K5-L3L4-Track2-DAY19-MaiLeBaVuong-2A202603872-Lakehouse-AI-Data
-- **Commit code & log được nộp:** `99e1237` (kèm commit báo cáo kế tiếp trên nhánh `main`)
+- **Commit code & log được nộp:** `48a2877` (kèm commit báo cáo kế tiếp trên nhánh `main`)
 - **Python, hệ điều hành và phiên bản dependency thực tế:**
   - Hệ điều hành: Windows (win32)
   - Python: `3.11.9` (trong `.venv`)
